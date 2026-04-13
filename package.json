@@ -1,0 +1,12 @@
+{
+  "name": "render_pract",
+  "version": "1.0.0",
+  "description": "Práctica de despliegue",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
